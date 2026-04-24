@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hà Mi — Beauty & Business</title>
+
+  <!-- Fonts: load trực tiếp trong <head>, không qua CSS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&family=DM+Sans:wght@300;400;500&display=swap">
+  <link rel="icon" type="image/png" href="L.png">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="grain"></div>
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- ═══ NAV ═══ -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#hero" class="logo">H<span class="logo-accent">·</span>M</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#goals">Goals</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="burger" id="burger" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div class="mob" id="mob">
+    <ul>
+      <li><a href="#about"   class="mob-link">About</a></li>
+      <li><a href="#skills"  class="mob-link">Skills</a></li>
+      <li><a href="#goals"   class="mob-link">Goals</a></li>
+      <li><a href="#contact" class="mob-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- ═══ HERO ═══ -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="orb o1"></div>
+      <div class="orb o2"></div>
+      <div class="grid-bg"></div>
+      <div class="deco-circle dc1"></div>
+      <div class="deco-circle dc2"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-pill">
+        <span class="pill-dot"></span>
+        Thái Nguyên · Open to opportunities
+      </div>
+
+      <h1 class="hero-name">
+        <span class="n1">Hà</span>
+        <span class="n2">Mi<em>.</em></span>
+      </h1>
+
+      <p class="hero-sub">
+        Chinese language Student &nbsp;·&nbsp;
+        <em>Beauty Creator</em> &nbsp;·&nbsp; Affiliate Marketer
+      </p>
+
+      <div class="hero-cta">
+        <a href="#about"   class="cta-solid">Khám phá →</a>
+        <a href="#contact" class="cta-ghost">Kết nối</a>
+      </div>
+    </div>
+
+    <!-- floating badge -->
+    
+
+    <div class="scroll-hint">
+      <div class="sh-bar"></div>
+      <span>scroll</span>
+    </div>
+  </section>
+
+  <!-- ═══ ABOUT ═══ -->
+  <section class="section" id="about">
+    <div class="wrap">
+      <p class="sec-label">01 — About</p>
+
+      <div class="about-grid">
+        <!-- left: text -->
+        <div class="about-text">
+          <h2 class="sec-title">Who am<br><em>I</em></h2>
+
+          <div class="prose">
+            <p>
+              19 tuổi, sinh viên <strong>Ngôn ngữ Trung</strong> tại Đại học Khoa học Thái Nguyên
+              — nhưng tôi không chờ tốt nghiệp mới bắt đầu. Trong khi bạn bè còn đang lướt
+              For You Page, tôi đang học cách biến nó thành nguồn thu nhập.
+            </p>
+            <p>
+              Lợi thế của tôi: <strong>tiếng Trung + làm đẹp + affiliate</strong> — bộ ba mà
+              ít người 19 tuổi nào đang khai thác. Tiếng Trung mở ra nguồn hàng và thị trường
+              tỷ đô, làm đẹp là ngành không bao giờ chết, và affiliate là cách monetize
+              không cần vốn lớn.
+            </p>
+            <p>
+              Tư duy của tôi đơn giản: <strong>học thứ thị trường cần, build thứ tạo ra
+              tiền thật</strong>. Không drama, không đợi hoàn hảo — chỉ cần bắt đầu và
+              tối ưu mỗi ngày.
+            </p>
+          </div>
+
+          <div class="tag-list">
+            <span>#BeautyMarketing</span>
+            <span>#AffiliateMarketing</span>
+            <span>#TikTokContent</span>
+            <span>#TiếngTrung</span>
+            <span>#GenZ</span>
+          </div>
+        </div>
+
+        <!-- right: stat cards -->
+        <div class="about-stats">
+          <div class="sc">
+            <div class="sc-big">19</div>
+            <div class="sc-lbl">Tuổi</div>
+          </div>
+          <div class="sc sc-warm">
+            <div class="sc-ico">💄</div>
+            <div class="sc-lbl">Beauty Creator</div>
+          </div>
+          <div class="sc sc-warm">
+            <div class="sc-ico">💸</div>
+            <div class="sc-lbl">Affiliate</div>
+          </div>
+          <div class="sc">
+            <div class="sc-big sc-cn">中文</div>
+            <div class="sc-lbl">Language Major</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Profile versions -->
+      <div class="profiles">
+        <p class="profiles-eyebrow">— Profile Versions</p>
+        <div class="profile-grid">
+          <div class="pc">
+            <div class="pc-tag">LinkedIn Bio</div>
+            <p>Chinese Language student @ TNU | Beauty content creator & affiliate marketer | Leveraging language skills and digital marketing to build sustainable income. Focused on turning beauty knowledge into business value. Results-driven, fast learner, Gen Z mindset.</p>
+          </div>
+          <div class="pc">
+            <div class="pc-tag">Creative Version</div>
+            <p>Tôi học tiếng Trung nhưng "nói chuyện" bằng content. 19 tuổi, đang biến sở thích làm đẹp thành kênh affiliate thực sự. Không phải influencer cho vui — mà là người đang xây hệ thống tạo ra giá trị từ đúng những thứ mình giỏi nhất.</p>
+          </div>
+          <div class="pc">
+            <div class="pc-tag">Business Focus</div>
+            <p>19-year-old Chinese Language student with active affiliate marketing experience in beauty & lifestyle. Combining language skills with content creation to access both Vietnamese and Chinese-speaking markets. Seeking collaboration and growth opportunities.</p>
+          </div>
+        </div>
+        <div class="bio-strip">
+          <span class="bs-label">⚡ Short Bio</span>
+          <span class="bs-text">Ngôn ngữ Trung · Beauty creator · Affiliate marketer · Building income before graduation · Thái Nguyên 🇻🇳</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ SKILLS ═══ -->
+  <section class="section section-alt" id="skills">
+    <div class="wrap">
+      <p class="sec-label">02 — Skills</p>
+      <h2 class="sec-title">What I<br><em>Bring.</em></h2>
+
+      <div class="skills-grid">
+        <div class="sk">
+          <div class="sk-top">
+            <span class="sk-ico">💄</span>
+            <h3>Beauty Content</h3>
+          </div>
+          <p>Lên ý tưởng, quay và đăng nội dung làm đẹp tối ưu cho TikTok. Hiểu audience beauty, review sản phẩm có chiều sâu, không chỉ unbox.</p>
+          <div class="skill-bar"><div class="skill-fill" data-pct="74"></div></div>
+          <span class="skill-num">74%</span>
+        </div>
+
+        <div class="sk">
+          <div class="sk-top">
+            <span class="sk-ico">💸</span>
+            <h3>Affiliate Marketing</h3>
+          </div>
+          <p>Chọn sản phẩm phù hợp audience, tối ưu link, theo dõi conversion. Biết cách kể chuyện để người ta thật sự mua.</p>
+          <div class="skill-bar"><div class="skill-fill" data-pct="66"></div></div>
+          <span class="skill-num">66%</span>
+        </div>
+
+        <div class="sk">
+          <div class="sk-top">
+            <span class="sk-ico">🀄</span>
+            <h3>Tiếng Trung</h3>
+          </div>
+          <p>Ngôn ngữ chính của ngành học — lợi thế tiếp cận thị trường Trung Quốc, nguồn sản phẩm và xu hướng làm đẹp mới nhất.</p>
+          <div class="skill-bar"><div class="skill-fill" data-pct="72"></div></div>
+          <span class="skill-num">72%</span>
+        </div>
+
+        <div class="sk">
+          <div class="sk-top">
+            <span class="sk-ico">📱</span>
+            <h3>TikTok Content</h3>
+          </div>
+          <p>Hiểu thuật toán TikTok, cách hook viewer trong 3 giây đầu và giữ retention đủ lâu để chuyển đổi thành sale.</p>
+          <div class="skill-bar"><div class="skill-fill" data-pct="70"></div></div>
+          <span class="skill-num">70%</span>
+        </div>
+
+        <div class="sk">
+          <div class="sk-top">
+            <span class="sk-ico">🤖</span>
+            <h3>AI Tools</h3>
+          </div>
+          <p>Dùng AI vào viết caption, nghiên cứu trend, tạo script nhanh và tối ưu workflow content hàng ngày.</p>
+          <div class="skill-bar"><div class="skill-fill" data-pct="68"></div></div>
+          <span class="skill-num">68%</span>
+        </div>
+
+        <div class="sk">
+          <div class="sk-top">
+            <span class="sk-ico">📊</span>
+            <h3>Marketing Thinking</h3>
+          </div>
+          <p>Hiểu consumer psychology trong ngành làm đẹp — biết tại sao người ta mua và cách đặt sản phẩm đúng thời điểm.</p>
+          <div class="skill-bar"><div class="skill-fill" data-pct="62"></div></div>
+          <span class="skill-num">62%</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ GOALS ═══ -->
+  <section class="section" id="goals">
+    <div class="wrap">
+      <p class="sec-label">03 — Goals</p>
+      <h2 class="sec-title">Where I'm<br><em>Heading.</em></h2>
+
+      <div class="goals-layout">
+        <!-- timeline -->
+        <div class="timeline">
+          <div class="tl active">
+            <div class="tl-dot"><div class="tl-dot-in"></div></div>
+            <div class="tl-body">
+              <div class="tl-period">Short-term · 2026</div>
+              <h3>Real Income</h3>
+              <p>Ngày càng gia tăng thu nhập từ affiliate beauty.</p>
+            </div>
+          </div>
+
+          <div class="tl">
+            <div class="tl-dot"><div class="tl-dot-in"></div></div>
+            <div class="tl-body">
+              <div class="tl-period">Mid-term · 2026–2027</div>
+              <h3>Build Beauty Brand Channel</h3>
+              <p>Xây dựng kênh content làm đẹp có identity riêng — không copy trend mà tạo ra nó. Kết hợp thị trường Việt Nam và nguồn hàng Trung Quốc.</p>
+            </div>
+          </div>
+
+          <div class="tl">
+            <div class="tl-dot"><div class="tl-dot-in"></div></div>
+            <div class="tl-body">
+              <div class="tl-period">Long-term · 2027+</div>
+              <h3>Own Digital Business</h3>
+              <p>Sở hữu business digital trong ngành làm đẹp, thành thạo cả hai thị trường Việt–Trung. Làm chủ thời gian, làm chủ thu nhập.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- values -->
+        <div class="values-box">
+          <h3 class="vb-title"><em>Core Values</em></h3>
+          <ul class="vlist">
+            <li>
+              <span class="v-star">✦</span>
+              <div>
+                <strong>Authentic Content</strong>
+                <p>Người xem mua vì tin tưởng — không phải vì bị thuyết phục. Nội dung thật mới tạo chuyển đổi thật.</p>
+              </div>
+            </li>
+            <li>
+              <span class="v-star">✦</span>
+              <div>
+                <strong>Language = Leverage</strong>
+                <p>Tiếng Trung không chỉ là môn học — là quyền truy cập vào thị trường tỷ đô mà ít người Việt khai thác.</p>
+              </div>
+            </li>
+            <li>
+              <span class="v-star">✦</span>
+              <div>
+                <strong>Build Assets Early</strong>
+                <p>Mỗi bài đăng là một tài sản. Xây dựng sớm để hưởng lợi lâu dài — không làm mãi mãi để sống.</p>
+              </div>
+            </li>
+            <li>
+              <span class="v-star">✦</span>
+              <div>
+                <strong>Look Good, Think Sharp</strong>
+                <p>Ngoại hình tốt mở cửa — tư duy sắc bén giữ cửa. Cả hai đều cần đầu tư nghiêm túc.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CONTACT ═══ -->
+  <section class="section section-contact" id="contact">
+    <div class="wrap">
+      <p class="sec-label">04 — Contact</p>
+      <div class="contact-layout">
+        <div class="contact-left">
+          <h2 class="sec-title">Let's<br><em>Connect.</em></h2>
+          <p class="contact-desc">
+            Có cơ hội collaboration, affiliate partnership, hoặc chỉ muốn nói chuyện về
+            beauty, kinh doanh và content? Tôi luôn mở với người có cùng hướng đi.
+          </p>
+        </div>
+
+        <div class="contact-cards">
+          <a href="tel:0707905846" class="cc cc-link">
+            <span class="cc-ico">📱</span>
+            <div class="cc-info">
+              <div class="cc-type">Phone</div>
+              <div class="cc-val">0707 905 846</div>
+            </div>
+            <span class="cc-arr">→</span>
+          </a>
+
+          <a href="https://www.instagram.com/mjjjthuiiu" target="_blank" rel="noopener" class="cc cc-link">
+            <span class="cc-ico">📸</span>
+            <div class="cc-info">
+              <div class="cc-type">Instagram</div>
+              <div class="cc-val">@mjjjthuiiu</div>
+            </div>
+            <span class="cc-arr">→</span>
+          </a>
+
+          <a href="https://www.facebook.com/mi.mekk.3" target="_blank" rel="noopener" class="cc cc-link">
+            <span class="cc-ico">💬</span>
+            <div class="cc-info">
+              <div class="cc-type">Facebook</div>
+              <div class="cc-val">mi.mekk.3</div>
+            </div>
+            <span class="cc-arr">→</span>
+          </a>
+
+          <a href="https://www.tiktok.com/@iuloppyy" target="_blank" rel="noopener" class="cc cc-link">
+            <span class="cc-ico">🎵</span>
+            <div class="cc-info">
+              <div class="cc-type">TikTok</div>
+              <div class="cc-val">@iuloppyy</div>
+            </div>
+            <span class="cc-arr">→</span>
+          </a>
+
+          <div class="cc">
+            <span class="cc-ico">📍</span>
+            <div class="cc-info">
+              <div class="cc-type">Location</div>
+              <div class="cc-val">Thái Nguyên 🇻🇳</div>
+            </div>
+          </div>
+
+          <div class="cc">
+            <span class="cc-ico">🎓</span>
+            <div class="cc-info">
+              <div class="cc-type">University</div>
+              <div class="cc-val">ĐH Khoa học TN</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <span>© 2025 Hà Mi · Built with intention</span>
+      <em class="footer-em">Making beauty work for me.</em>
+    </footer>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
